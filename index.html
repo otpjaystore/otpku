@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verifikasi OTP XL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <h1>Verifikasi OTP XL</h1>
+                <div class="logo">
+                    <div class="circle circle-1"></div>
+                    <div class="circle circle-2"></div>
+                </div>
+            </div>
+            
+            <div class="card-body">
+                <!-- Form Request OTP -->
+                <div id="request-otp-form" class="form-container">
+                    <h2>Minta Kode OTP</h2>
+                    <div class="input-group">
+                        <label for="phone-number">Nomor HP XL</label>
+                        <input type="tel" id="phone-number" placeholder="08xx-xxxx-xxxx" required>
+                    </div>
+                    <button id="request-otp-btn" class="btn">Minta OTP</button>
+                    <div id="request-otp-message" class="message"></div>
+                </div>
+                
+                <!-- Form Verifikasi OTP -->
+                <div id="verify-otp-form" class="form-container hidden">
+                    <h2>Verifikasi OTP</h2>
+                    <div class="input-group">
+                        <label for="otp-code">Kode OTP</label>
+                        <input type="text" id="otp-code" placeholder="Masukkan 6 digit kode" maxlength="6" required>
+                    </div>
+                    <div class="button-group">
+                        <button id="verify-otp-btn" class="btn">Verifikasi</button>
+                        <button id="back-btn" class="btn btn-secondary">Kembali</button>
+                    </div>
+                    <div id="verify-otp-message" class="message"></div>
+                </div>
+                
+                <!-- Loading Animation -->
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <p>Memproses...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
